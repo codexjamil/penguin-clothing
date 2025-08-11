@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Fashion</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        .font-bebas-neue {
+            font-family: "Bebas Neue", sans-serif;
+        }
+
+
+        .font-roboto {
+            font-family: "Roboto", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="font-roboto">
+    <header class="bg-[#FFFBF0] pl-4">
+        <!-- Navbar start -->
+        <nav class="bg-[#FFFBF0]  text-stone-700"> <!-- ন্যাভবার ব্যাকগ্রাউন্ড ডার্ক গ্রে, টেক্সট সাদা -->
+
+            <!-- Max width container -->
+            <div class="max-w-7xl mx-auto  sm:px-6 lg:px-8"> <!-- Content max-width + horizontal padding -->
+                <div class="flex justify-between items-center h-16">
+                    <!-- Flexbox: space-between, vertically center, height 64px -->
+
+                    <!-- Left: Logo + Site Name -->
+                    <div class="flex items-center gap-2 font-bold text-xl">
+                        <!-- Flex, vertical center, gap between logo & text, bold & big text -->
+                        <img src="icons/logo.png" alt="Logo" class=" h-14">
+                        <!-- Logo image (width=32px, height=32px) -->
+                    </div>
+
+                    <!-- Desktop Menu (hidden in mobile) -->
+                    <div class="hidden md:flex gap-6"> <!-- Hide on small screens, flex with gap-6 -->
+                        <a href="#" class="hover:text-yellow-400">Home</a> <!-- Menu item with hover color -->
+                        <a href="#" class="hover:text-yellow-400">About</a>
+                        <a href="#" class="hover:text-yellow-400">Contact</a>
+                        <a href="#" class="hover:text-yellow-400">Services</a>
+                    </div>
+
+                    <!-- Mobile Hamburger Button -->
+                    <div class="md:hidden"> <!-- Only show on small screens -->
+                        <button id="menu-btn" class="focus:outline-none"> <!-- Remove outline on focus -->
+                            <!-- Hamburger Icon (SVG) -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg"> <!-- Icon size = 24px -->
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                                <!-- 3 horizontal lines -->
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Mobile Menu (hidden by default) -->
+            <div id="mobile-menu" class="hidden md:hidden px-4 pb-4"> <!-- Hidden, show only on mobile -->
+                <a href="#" class="block py-2 hover:text-yellow-400">Home</a>
+                <!-- Block element with vertical padding -->
+                <a href="#" class="block py-2 hover:text-yellow-400">About</a>
+                <a href="#" class="block py-2 hover:text-yellow-400">Contact</a>
+                <a href="#" class="block py-2 hover:text-yellow-400">Services</a>
+            </div>
+        </nav>
+        <!-- banner start -->
+        <div class=" max-w-7xl mx-auto md:flex md:items-center md:justify-around ">
+            <div>
+                <h1 class=" font-bebas-neue  text-7xl uppercase"><span class=" text-orange-400">Be the penguins</span>
+                    <br> <span class="text-stone-800"> of winter</span>
+                </h1>
+                <p class="mt-1">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                <button
+                    class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                        stroke="currentColor" class="size-6" class="text-white">
+                        <path strokeLinecap="round" strokeLinejoin="round"
+                            d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                    </svg>
+                    <span> BUY NOW</span></button>
+            </div>
+            <div>
+                <img src="images/model.png" alt="">
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto">
+        <!-- women jacket section -->
+        <section class="my-12">
+            <h3 class="text-5xl uppercase text-[#363958] font-bebas-neue">women jacket</h3>
+            <!-- jacket card container-->
+            <div class="grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2">
+                <!-- jacket card 1-->
+                <div class="p-5 space-y-4 rounded-b-3xl drop-shadow-lg">
+                    <img class="p-5 rounded-3xl bg-[#F1F1F1]" src="images/jacket-1.png" alt="">
+                    <h4 class="text-2xl font-bold uppercase">yellow coat jacket</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-[#FABE4C] text-4xl">$234</h2>
+                        <button
+                            class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                                stroke="currentColor" class="size-6" class="text-white">
+                                <path strokeLinecap="round" strokeLinejoin="round"
+                                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            <span> BUY NOW</span></button>
+                    </div>
+                </div>
+                <!-- jacket card 2-->
+                <div class="p-5 space-y-4 rounded-b-3xl drop-shadow-lg">
+                    <img class="p-5 rounded-3xl bg-[#F1F1F1]" src="images/jacket-2.png" alt="">
+                    <h4 class="text-2xl font-bold uppercase">yellow coat jacket</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-[#FABE4C] text-4xl">$234</h2>
+                        <button
+                            class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                                stroke="currentColor" class="size-6" class="text-white">
+                                <path strokeLinecap="round" strokeLinejoin="round"
+                                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            <span> BUY NOW</span></button>
+                    </div>
+                </div>
+                <!-- jacket card 3-->
+                <div class="p-5 space-y-4 rounded-b-3xl drop-shadow-lg">
+                    <img class="p-5 rounded-3xl bg-[#F1F1F1]" src="images/jacket-3.png" alt="">
+                    <h4 class="text-2xl font-bold uppercase">yellow coat jacket</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-[#FABE4C] text-4xl">$234</h2>
+                        <button
+                            class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                                stroke="currentColor" class="size-6" class="text-white">
+                                <path strokeLinecap="round" strokeLinejoin="round"
+                                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            <span> BUY NOW</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- man jacket section -->
+        <section class="my-12">
+            <h3 class="text-5xl uppercase text-[#363958] font-bebas-neue">men jacket</h3>
+            <!-- jacket card container-->
+            <div class="grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2">
+                <!-- jacket card 1-->
+                <div class="p-5 space-y-4 rounded-b-3xl drop-shadow-lg">
+                    <img class="p-5 rounded-3xl bg-[#F1F1F1]" src="images/jacket-4.png" alt="">
+                    <h4 class="text-2xl font-bold uppercase">yellow coat jacket</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-[#FABE4C] text-4xl">$234</h2>
+                        <button
+                            class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                                stroke="currentColor" class="size-6" class="text-white">
+                                <path strokeLinecap="round" strokeLinejoin="round"
+                                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            <span> BUY NOW</span></button>
+                    </div>
+                </div>
+                <!-- jacket card 2-->
+                <div class="p-5 space-y-4 rounded-b-3xl drop-shadow-lg">
+                    <img class="p-5 rounded-3xl bg-[#F1F1F1]" src="images/jacket-5.png" alt="">
+                    <h4 class="text-2xl font-bold uppercase">yellow coat jacket</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-[#FABE4C] text-4xl">$234</h2>
+                        <button
+                            class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                                stroke="currentColor" class="size-6" class="text-white">
+                                <path strokeLinecap="round" strokeLinejoin="round"
+                                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            <span> BUY NOW</span></button>
+                    </div>
+                </div>
+                <!-- jacket card 3-->
+                <div class="p-5 space-y-4 rounded-b-3xl drop-shadow-lg">
+                    <img class="p-5 rounded-3xl bg-[#F1F1F1]" src="images/jacket-6.png" alt="">
+                    <h4 class="text-2xl font-bold uppercase">yellow coat jacket</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-[#FABE4C] text-4xl">$234</h2>
+                        <button
+                            class="bg-green-300 mt-2 py-4 px-4 rounded-xl text-white font-medium flex bg-gradient-to-r from-[#A4BC46] to-[#85A019] items-center gap-2 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" strokeWidth={1.5}
+                                stroke="currentColor" class="size-6" class="text-white">
+                                <path strokeLinecap="round" strokeLinejoin="round"
+                                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            <span> BUY NOW</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- feature section start -->
+        <section class="md:flex items-end justify-between mb-60 mt-36">
+            <div class="flex-1">
+                <!-- card start 1 -->
+                <div class="flex gap-12 justify-between items-center rounded-2xl max-w-lg shadow-md mb-12">
+                    <div>
+                        <img class="p-2 max-w-20" src="icons/house.png" alt="">
+                    </div>
+                    <div class="p-3">
+                        <h1 class="font-roboto text-2xl uppercase font-bold text-[#363958]">find the perfect fit</h1>
+                        <p class="font-roboto text-base font-normal">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod corporis ea eligendi commodi! Omnis sunt, modi eligendi iure perferendis quasi.</p>
+                    </div>
+                </div>
+
+                <!-- card start 2 -->
+                <div class="flex gap-12 justify-between items-center rounded-2xl max-w-lg shadow-md mb-12">
+                    <div>
+                        <img class="p-2 max-w-20" src="icons/box.png" alt="">
+                    </div>
+                    <div class="p-3">
+                        <h1 class="font-roboto text-2xl uppercase font-bold text-[#363958]">Free Exchanges</h1>
+                        <p class="font-roboto text-base font-normal">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor autem, est minima dolorum necessitatibus quidem aliquam maiores. Optio, ut. Assumenda.</p>
+                    </div>
+                </div>
+
+                <!-- card start 3 -->
+                <div class="flex gap-12 justify-between items-center rounded-2xl max-w-lg shadow-md">
+                    <div>
+                        <img class="p-2 max-w-20" src="icons/question.png" alt="">
+                    </div>
+                    <div class="p-3">
+                        <h1 class="font-roboto text-2xl uppercase font-bold text-[#363958]">Contact Our Seller</h1>
+                        <p class="font-roboto text-base font-normal">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iure, ratione repellat quas quod officia optio consequatur voluptates exercitationem delectus dolorum.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-1">
+                <img src="images/shopping.png" alt="">
+            </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+
+</html>
